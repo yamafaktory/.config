@@ -29,6 +29,8 @@ nodejs
 npm
 openai-codex
 opentofu
+pacman-contrib
+paru
 polkit-kde-agent
 postgresql-libs
 pre-commit

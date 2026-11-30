@@ -23,7 +23,7 @@ radius = 12
 widget_spacing = 6
 start = [ "launcher", "clock", "cpu", "temp", "ram", "network_rx", "network_tx", "active_window", "media" ]
 center = [ "workspaces" ]
-end = [ "recorder", "tray", "notifications", "battery", "volume", "brightness", "control-center" ]
+end = [ "recorder", "updates", "tray", "notifications", "battery", "volume", "brightness", "control-center" ]
 
 [widget.clock]
 type = "clock"
@@ -40,9 +40,16 @@ max_length = 145.0
 [widget.recorder]
 type = "noctalia/screen_recorder:recorder"
 
+[widget.updates]
+type = "yuuto/arch-updater:widget"
+
 [plugins]
 auto_update = "none"
-enabled = [ "noctalia/screen_recorder" ]
+enabled = [ "noctalia/screen_recorder", "yuuto/arch-updater" ]
+
+[plugin_settings."yuuto/arch-updater"]
+aur_helper = "paru"
+auto_check_hours = 1
 
 [control_center]
 show_shortcut_labels = true

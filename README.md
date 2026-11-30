@@ -44,7 +44,7 @@ The `.gitignore` ignores everything by default. It lets through each tracked fil
 
 The script does four things:
 
-- It installs what I add on top of the CachyOS installer with `shelly`: repo packages from `install/packages.txt`, AUR packages from `install/aur.txt`.
+- It installs what I add on top of the CachyOS installer: repo packages from `install/packages.txt` with `pacman`, AUR packages from `install/aur.txt` with `paru`.
 - It adds NVIDIA's GeForce NOW Flatpak remote and installs the app.
 - It starts GeForce NOW on the NVIDIA GPU, through a Flatpak override.
 - It enables Docker and adds my user to the `docker` group.
