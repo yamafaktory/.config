@@ -24,6 +24,7 @@ just
 kubectl
 lazygit
 libreoffice-fresh
+luciole
 neovim
 nodejs
 npm
@@ -41,5 +42,7 @@ shellcheck
 shfmt
 socat
 steam
+umbriel
 uv
+xdg-desktop-portal-umbriel
 xpadneo-dkms

@@ -29,6 +29,11 @@ noctalia/*
 noctalia/palettes/*
 !noctalia/palettes/*.json
 
+!umbriel/
+umbriel/*
+!umbriel/config.toml
+!umbriel/noctalia.toml
+
 !nvim/
 nvim/*
 !nvim/init.lua

@@ -12,6 +12,7 @@ My Linux desktop configuration for CachyOS with the niri window manager and the 
 | `git/` | global git config and global ignore |
 | `niri/` | niri config and its Noctalia colors |
 | `noctalia/` | Noctalia config and the Rosé Pine palette |
+| `umbriel/` | Umbriel compositor config and its Noctalia colors |
 | `nvim/` | Neovim config and its plugin lock file |
 | `install/` | install script and package list |
 
