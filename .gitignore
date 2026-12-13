@@ -17,11 +17,6 @@ fish/*
 ghostty/*
 !ghostty/config
 
-!niri/
-niri/*
-!niri/config.kdl
-!niri/noctalia.kdl
-
 !noctalia/
 noctalia/*
 !noctalia/config.toml

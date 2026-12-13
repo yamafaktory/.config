@@ -1,6 +1,6 @@
 # .config
 
-My Linux desktop configuration for CachyOS with the niri window manager and the Noctalia shell.
+My Linux desktop configuration for CachyOS with the Umbriel compositor and the Noctalia shell.
 
 ## What is tracked
 
@@ -10,7 +10,6 @@ My Linux desktop configuration for CachyOS with the niri window manager and the 
 | `fish/` | fish config |
 | `ghostty/` | Ghostty terminal config |
 | `git/` | global git config and global ignore |
-| `niri/` | niri config and its Noctalia colors |
 | `noctalia/` | Noctalia config and the Rosé Pine palette |
 | `umbriel/` | Umbriel compositor config and its Noctalia colors |
 | `nvim/` | Neovim config and its plugin lock file |
