@@ -9,7 +9,7 @@ mode = "dark"
 
 [theme.templates]
 enable_builtin_templates = true
-builtin_ids = [ "gtk3", "gtk4", "qt", "kcolorscheme", "niri", "umbriel", "ghostty" ]
+builtin_ids = [ "gtk3", "gtk4", "qt", "kcolorscheme", "umbriel", "ghostty" ]
 
 [bar.default]
 position = "bottom"

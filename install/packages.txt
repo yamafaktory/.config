@@ -1,6 +1,7 @@
+adw-gtk-theme
 asciinema
 azure-cli
-cachyos-niri-noctalia
+capitaine-cursors
 cargo-audit
 cargo-fuzz
 cargo-nextest
@@ -16,6 +17,7 @@ gimp
 git-cliff
 github-cli
 glab
+gnome-keyring
 gpu-screen-recorder
 gradle
 htop
@@ -26,7 +28,10 @@ lazygit
 libreoffice-fresh
 luciole
 neovim
+noctalia
 nodejs
+noto-fonts
+noto-fonts-emoji
 npm
 openai-codex
 opentofu
@@ -44,5 +49,7 @@ socat
 steam
 umbriel
 uv
+wl-clipboard
+xdg-desktop-portal-gtk
 xdg-desktop-portal-umbriel
 xpadneo-dkms
