@@ -392,6 +392,10 @@ default_extent_fraction = 0.5
 [[window_rule]]
 blur = true
 
+[[window_rule]]
+match.is_focused = false
+opacity = 0.66
+
 # Ignore client blur requests for one application and its popups.
 # [[window_rule]]
 # match.app_id = "^org[.]gnome[.]Nautilus$"
