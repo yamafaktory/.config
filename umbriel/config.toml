@@ -396,6 +396,11 @@ blur = true
 match.is_focused = false
 opacity = 0.66
 
+[[window_rule]]
+match.app_id = "^com[.]mitchellh[.]ghostty$"
+match.is_focused = true
+opacity = 0.9
+
 # Ignore client blur requests for one application and its popups.
 # [[window_rule]]
 # match.app_id = "^org[.]gnome[.]Nautilus$"
