@@ -81,6 +81,9 @@ show_cheatsheet = false
 # Blur uses a smaller radius than the built-in default.
 # https://docs.noctalia.dev/umbriel/appearance/
 #
+[appearance]
+opaque_fullscreen = false
+
 [appearance.blur]
 radius = 3
 
@@ -393,6 +396,15 @@ default_extent_fraction = 0.5
 blur = true
 
 [[window_rule]]
+match.is_focused = false
+opacity = 0.66
+
+[[window_rule]]
+match.is_fullscreen = true
+opacity = 1.0
+
+[[window_rule]]
+match.app_id = "^com[.]mitchellh[.]ghostty$"
 match.is_focused = false
 opacity = 0.66
 
